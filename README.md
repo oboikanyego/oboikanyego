@@ -19,27 +19,33 @@ I'm continuously expanding my engineering skills, with a growing focus on backen
 
 ## 🛠️ Tech Stack & Tools
 
-**Frontend**
+### Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=angular,ionic,ts,js,html,css,scss](https://skillicons.dev/icons?i=angular,ionic,ts,js,html,css,scss)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,ionic,ts,js,html,css,scss" alt="Frontend technologies" />
+</p>
 
-**Backend & Databases**
+### Backend Development & Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" alt="Backend and database technologies" />
+</p>
 
-**DevOps, Cloud & Development Tools**
+### DevOps, Cloud & Development Tools
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,postman,aws,azure](https://skillicons.dev/icons?i=git,github,docker,linux,postman,aws,azure)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,aws,azure" alt="DevOps and development tools" />
+</p>
 
-**Additional technologies and integrations**
+### Additional Technologies
 
-- REST API development
+- REST API Development
 - JWT Authentication & Role-Based Access Control
-- Socket.IO & real-time communication
+- Socket.IO & Real-time Communication
 - Redis
 - Cloudinary
-- PayFast & Paystack integrations
-- CI/CD workflows
+- PayFast & Paystack Integrations
+- CI/CD Workflows
 - MongoDB Atlas
 
 ---
@@ -59,7 +65,7 @@ An e-commerce platform focused on showcasing and selling locally made South Afri
 - Payment integration.
 - Customer and product management.
 
-🌐 [Live Application][(https://kasi-drop.netlify.app/)]
+🌐 [Live Application](https://kasi-drop-api-9rdonrender.com)
 
 💻 [Frontend Repository](https://github.com/oboikanyego/kasi-drop-ui) | [Backend Repository](https://github.com/oboikanyego/kasi-drop-api)
 
@@ -85,15 +91,22 @@ My personal developer portfolio showcasing my experience, skills, projects and p
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=oboikanyego&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=oboikanyego\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=oboikanyego&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=oboikanyego\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=oboikanyego&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oboikanyego&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=oboikanyego&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=oboikanyego\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=oboikanyego&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+
+---
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=oboikanyego&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=oboikanyego\&theme=tokyo-night\&hide_border=true)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=oboikanyego&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</p>
 
 ---
 
@@ -119,10 +132,33 @@ My current learning roadmap includes:
 
 I'm always interested in connecting with developers, engineers, entrepreneurs and people building meaningful technology.
 
-\<p align="left">   \<a href="[https://github.com/oboikanyego](https://github.com/oboikanyego)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://oboikanyego-portfolio.netlify.app/](https://oboikanyego-portfolio.netlify.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<!-- Add your LinkedIn profile URL -->   \<!-- Add your professional email address --> \</p>
+<p align="left">
+  <a href="https://github.com/oboikanyego">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://oboikanyego-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <!-- Replace with your LinkedIn profile URL -->
+  <!--
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  -->
+  <!-- Replace with your professional email address -->
+  <!--
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  -->
+</p>
 
 ---
 
-\<p align="center">   \<b>Building solutions. Learning continuously. Growing as an engineer.\</b> \</p>
+<p align="center">
+  <b>Building solutions. Learning continuously. Growing as an engineer.</b>
+</p>
 
-\<p align="center">   Thanks for visiting my profile! ⭐ \</p>
+<p align="center">
+  Thanks for visiting my profile! ⭐
+</p>
