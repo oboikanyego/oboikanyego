@@ -1,8 +1,5 @@
 <!-- Generated GitHub profile metrics are maintained by .github/workflows/metrics.yml -->
 
-<p align="center">
-  <img src="./github-metrics.svg" alt="Oboikanyego (BK) Radipabe — GitHub profile, activity and technology metrics" width="100%" />
-</p>
 
 <h1 align="center">Oboikanyego (BK) Radipabe</h1>
 
