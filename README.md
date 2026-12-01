@@ -89,24 +89,13 @@ My personal developer portfolio showcasing my experience, skills, projects and p
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Statistics & Activity
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=oboikanyego&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oboikanyego&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  <img src="./github-metrics.svg" alt="GitHub statistics, language usage, activity and contribution calendar" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=oboikanyego&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=oboikanyego&theme=tokyo-night&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
-</p>
+> Metrics are generated automatically every day using GitHub Actions.
 
 ---
 
