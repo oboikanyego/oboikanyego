@@ -1,153 +1,53 @@
-# Hi, I'm Oboikanyego (BK) Radipabe 👋
-
-### Intermediate Full-Stack Software Engineer | Angular • Node.js • TypeScript
-
-I'm a South African Software Engineer with **4+ years of professional experience** building web applications, REST APIs, and business-focused software solutions.
-
-I enjoy turning ideas and real-world problems into practical, scalable applications. My experience spans frontend development, backend engineering, database integration, authentication, API development, and deployment.
-
-I'm continuously expanding my engineering skills, with a growing focus on backend architecture, cloud engineering, DevOps, microservices, and Kubernetes.
-
-- 💻 Currently working with Angular, TypeScript, Node.js and Express.
-- 🚀 Building practical products and SaaS solutions.
-- 🏗️ Interested in scalable systems, backend engineering and cloud infrastructure.
-- 📚 Currently developing my skills in DevOps, Docker, Kubernetes and Azure.
-- 🇿🇦 Based in South Africa.
-- 🎯 Career goal: Growing into a Senior Software Engineer.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,ionic,ts,js,html,css,scss" alt="Frontend technologies" />
-</p>
-
-### Backend Development & Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql" alt="Backend and database technologies" />
-</p>
-
-### DevOps, Cloud & Development Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,aws,azure" alt="DevOps and development tools" />
-</p>
-
-### Additional Technologies
-
-- REST API Development
-- JWT Authentication & Role-Based Access Control
-- Socket.IO & Real-time Communication
-- Redis
-- Cloudinary
-- PayFast & Paystack Integrations
-- CI/CD Workflows
-- MongoDB Atlas
-
----
-
-## 🚀 Featured Projects
-
-Here are some of the projects I've been building.
-
-### 1. KasiDrop – South African E-commerce Platform
-
-An e-commerce platform focused on showcasing and selling locally made South African products.
-
-**Technologies:** Ionic, Angular, TypeScript, Node.js, Express, MongoDB, PayFast.
-
-- Product discovery and shopping experiences.
-- AI-powered shopping assistance.
-- Payment integration.
-- Customer and product management.
-
-🌐 [Live Application](https://kasi-drop-api-9rdonrender.com)
-
-💻 [Frontend Repository](https://github.com/oboikanyego/kasi-drop-ui) | [Backend Repository](https://github.com/oboikanyego/kasi-drop-api)
-
-### 2. DentaCare – Dental Care Platform
-
-A dental care web application designed to provide a digital experience for dental services.
-
-**Technologies:** Angular, TypeScript, Node.js and web technologies.
-
-🌐 [Live Application](https://dentacare-ec0038.netlify.app/)
-
-### 3. Developer Portfolio
-
-My personal developer portfolio showcasing my experience, skills, projects and professional background.
-
-**Technologies:** Angular, TypeScript, Node.js, MongoDB, Cloudinary.
-
-🌐 [Visit My Portfolio](https://oboikanyego-portfolio.netlify.app/)
-
-💻 [Portfolio Repository](https://github.com/oboikanyego/my-portfolio)
-
----
-
-## 📊 GitHub Statistics & Activity
-
 <p align="center">
-  <img src="./github-metrics.svg" alt="GitHub statistics, language usage, activity and contribution calendar" width="100%" />
-</p>
-
-> Metrics are generated automatically every day using GitHub Actions.
-
----
-
-## 🌱 Currently Learning
-
-I'm investing in becoming a stronger backend and cloud-focused engineer.
-
-My current learning roadmap includes:
-
-- Linux fundamentals and networking.
-- PostgreSQL and database engineering.
-- Advanced Node.js and NestJS.
-- Docker and containerisation.
-- CI/CD pipelines and automation.
-- Microservices architecture.
-- Kubernetes and orchestration.
-- Observability and monitoring.
-- Microsoft Azure and cloud infrastructure.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, engineers, entrepreneurs and people building meaningful technology.
-
-<p align="left">
-  <a href="https://github.com/oboikanyego">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://oboikanyego-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <!-- Replace with your LinkedIn profile URL -->
-  <!--
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  -->
-  <!-- Replace with your professional email address -->
-  <!--
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  -->
-</p>
-
----
-
-<p align="center">
-  <b>Building solutions. Learning continuously. Growing as an engineer.</b>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://my-github-bio.vercel.app/api/w/header?o=NY_RSsQwEEV_JeRJofoB-7bKCiK4Yn0TH6bttM02yYRkYi0i-C1-ml_ipF3fcpl7c8_91JZo0jvNGJ3xYHWl00jzUyQXWO84Zqx0ThjFs1CW80hJDrrDdxEeHIo4NmQm8AsOpC5uHi7VM3QmQINiiWSL5d6XCuwMMKq7bO1VzdBOqqaeZ4ioDn4wHqVICCZjbZLQ3g_ZQlS_3z_qZQlYt9EEXuUjdXh9Suv78BEiplSSDJxL8hjQKyZFIVDk7A0bTOdx9dm0jeuhZRGvuqbMo9r30bSg3yrdjiasB9goJM3CkFaGsl0ITuVPPNf_Z27JOfCdUPjgVMxeNdnYTpyDpXnr_foD&amp;theme=midnight&amp;mode=dark">
+    <img alt="Oboikanyego (BK) Radipabe — Intermediate Full-Stack Software Engineer, Angular, TypeScript, Node.js and Express. Open to opportunities." width="100%" src="https://my-github-bio.vercel.app/api/w/header?o=NY_RSsQwEEV_JeRJofoB-7bKCiK4Yn0TH6bttM02yYRkYi0i-C1-ml_ipF3fcpl7c8_91JZo0jvNGJ3xYHWl00jzUyQXWO84Zqx0ThjFs1CW80hJDrrDdxEeHIo4NmQm8AsOpC5uHi7VM3QmQINiiWSL5d6XCuwMMKq7bO1VzdBOqqaeZ4ioDn4wHqVICCZjbZLQ3g_ZQlS_3z_qZQlYt9EEXuUjdXh9Suv78BEiplSSDJxL8hjQKyZFIVDk7A0bTOdx9dm0jeuhZRGvuqbMo9r30bSg3yrdjiasB9goJM3CkFaGsl0ITuVPPNf_Z27JOfCdUPjgVMxeNdnYTpyDpXnr_foD&amp;theme=midnight&amp;mode=light">
+  </picture>
 </p>
 
 <p align="center">
-  Thanks for visiting my profile! ⭐
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://my-github-bio.vercel.app/api/w/numbers?o=VYsxDsIwEAS_Em1LCkCp0vIBWoQoTLRIhosvunMQKPLf445Q7uzMAlF9oUemjTEFQYuYOTr664J3kJn17HYVS7hT6rgwmDeT6YPuUWvT8DPRItNAlPaXHffb7mz65JD9TzlshJPOKdsX5VZW&amp;theme=midnight&amp;mode=dark">
+    <img alt="4+ years of professional experience, 20+ projects, based in South Africa." width="100%" src="https://my-github-bio.vercel.app/api/w/numbers?o=VYsxDsIwEAS_Em1LCkCp0vIBWoQoTLRIhosvunMQKPLf445Q7uzMAlF9oUemjTEFQYuYOTr664J3kJn17HYVS7hT6rgwmDeT6YPuUWvT8DPRItNAlPaXHffb7mz65JD9TzlshJPOKdsX5VZW&amp;theme=midnight&amp;mode=light">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://my-github-bio.vercel.app/api/w/stack?o=hZLNUsIwFIVfhbkLVx0foDux6uigA8LOYRGaawmkuSU_CDK8u5eW6mVcsDznfEnuTw5gidaQQ0RfG6csZBCW9DX2VDcR8ugTZpACemb2lDheUuAANG5ZVJ5SEyD_OIBVC7QcPHpyEZ3mVJsa8k9lA99hItYdaEpyzClXJas8Y_3Ju7NzzH4hQ86UAnlutQDivsFQesPF_lEzNqedKdCV2qp_6AubPTo_wX0wVOWauxjcDAoV1bVmHGlcBXHvGxu37Ij3cdd4DBJ6ODsCqslVpBcCej05xVBCDa-g4pMbK7hxZ04nI4l61EY--d7qy1ZnRDZwo_eW0tW1VUaO78lcjFgTD02utOgMgVjj0k4Qo1YLQH0nj_JXtJornh9_AA&amp;theme=midnight&amp;mode=dark">
+    <img alt="Technology stack: Angular, Ionic, TypeScript, JavaScript, Node.js, Express, MongoDB, PostgreSQL, Redis, Git, Docker, Linux and Azure." width="100%" src="https://my-github-bio.vercel.app/api/w/stack?o=hZLNUsIwFIVfhbkLVx0foDux6uigA8LOYRGaawmkuSU_CDK8u5eW6mVcsDznfEnuTw5gidaQQ0RfG6csZBCW9DX2VDcR8ugTZpACemb2lDheUuAANG5ZVJ5SEyD_OIBVC7QcPHpyEZ3mVJsa8k9lA99hItYdaEpyzClXJas8Y_3Ju7NzzH4hQ86UAnlutQDivsFQesPF_lEzNqedKdCV2qp_6AubPTo_wX0wVOWauxjcDAoV1bVmHGlcBXHvGxu37Ij3cdd4DBJ6ODsCqslVpBcCej05xVBCDa-g4pMbK7hxZ04nI4l61EY--d7qy1ZnRDZwo_eW0tW1VUaO78lcjFgTD02utOgMgVjj0k4Qo1YLQH0nj_JXtJornh9_AA&amp;theme=midnight&amp;mode=light">
+  </picture>
+</p>
+
+## Featured Projects
+
+### [KasiDrop](https://github.com/oboikanyego/kasi-drop-ui) — South African E-commerce Platform
+
+An e-commerce platform focused on showcasing and selling locally made South African products, with AI-powered shopping assistance and payment integration.
+
+- **Frontend:** [Ionic / Angular](https://github.com/oboikanyego/kasi-drop-ui)
+- **Backend:** [Node.js / Express API](https://github.com/oboikanyego/kasi-drop-api)
+- **Technologies:** TypeScript, MongoDB, PayFast, AI integrations.
+
+### [DentaCare](https://dentacare-ec0038.netlify.app/) — Dental Care Platform
+
+A dental-care web application designed to provide a digital experience for dental services.
+
+### [Developer Portfolio](https://oboikanyego-portfolio.netlify.app/)
+
+My personal portfolio showcasing my engineering experience, technical skills and selected projects. Built with Angular and supported by a Node.js backend.
+
+- [Live portfolio](https://oboikanyego-portfolio.netlify.app/)
+- [Source repository](https://github.com/oboikanyego/my-portfolio)
+
+## Let's Connect
+
+- **GitHub:** [@oboikanyego](https://github.com/oboikanyego)
+- **Portfolio:** [oboikanyego-portfolio.netlify.app](https://oboikanyego-portfolio.netlify.app/)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://my-github-bio.vercel.app/api/w/footer?o=DcrBDYAgDEbhVch_Ng7gFB5cgMQKBKGmBYwx7m6PL997cTJnLGgkJVV_YoJGvlfhcjUsTTpN6Epiz8PdOLIaYKdhUUjVB7Leoq9Z3cHiRtLUUg0zvh8&amp;theme=midnight&amp;mode=dark">
+    <img alt="Thanks for visiting." width="100%" src="https://my-github-bio.vercel.app/api/w/footer?o=DcrBDYAgDEbhVch_Ng7gFB5cgMQKBKGmBYwx7m6PL997cTJnLGgkJVV_YoJGvlfhcjUsTTpN6Epiz8PdOLIaYKdhUUjVB7Leoq9Z3cHiRtLUUg0zvh8&amp;theme=midnight&amp;mode=light">
+  </picture>
 </p>
